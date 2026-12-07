@@ -375,8 +375,8 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed deployment instructions.
 
 ## 💬 Questions?
 
-- Open a [GitHub Discussion](https://github.com/iamtherealtim/upwatch/discussions)
-- Check existing [Issues](https://github.com/iamtherealtim/upwatch/issues)
+- Open a [GitHub Discussion](https://github.com/daemonlabsapp/upwatch/discussions)
+- Check existing [Issues](https://github.com/daemonlabsapp/upwatch/issues)
 - Read the [README](README.md) and [DEPLOYMENT](DEPLOYMENT.md) guides
 
 ## 📄 License

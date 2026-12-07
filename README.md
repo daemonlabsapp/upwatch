@@ -12,9 +12,9 @@ UpWatch is a self-hosted status page and uptime monitoring solution built with C
 [![CodeIgniter](https://img.shields.io/badge/CodeIgniter-4.5-EF4223?logo=codeigniter&logoColor=white)](https://codeigniter.com)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-4479A1?logo=mysql&logoColor=white)](https://mysql.com)
-[![GitHub Actions](https://img.shields.io/github/actions/workflow/status/iamtherealtim/upwatch/build.yml?branch=main&logo=github&label=build)](https://github.com/iamtherealtim/upwatch/actions)
-[![GitHub Issues](https://img.shields.io/github/issues/iamtherealtim/upwatch?logo=github)](https://github.com/iamtherealtim/upwatch/issues)
-[![GitHub Stars](https://img.shields.io/github/stars/iamtherealtim/upwatch?style=social)](https://github.com/iamtherealtim/upwatch/stargazers)
+[![GitHub Actions](https://img.shields.io/github/actions/workflow/status/daemonlabsapp/upwatch/build.yml?branch=main&logo=github&label=build)](https://github.com/daemonlabsapp/upwatch/actions)
+[![GitHub Issues](https://img.shields.io/github/issues/daemonlabsapp/upwatch?logo=github)](https://github.com/daemonlabsapp/upwatch/issues)
+[![GitHub Stars](https://img.shields.io/github/stars/daemonlabsapp/upwatch?style=social)](https://github.com/daemonlabsapp/upwatch/stargazers)
 
 ## 📋 Table of Contents
 
@@ -62,7 +62,7 @@ UpWatch includes an interactive installation wizard that handles database setup,
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/iamtherealtim/upwatch.git
+   git clone https://github.com/daemonlabsapp/upwatch.git
    cd upwatch
    ```
 
@@ -665,7 +665,7 @@ Before deploying to production:
 
 ```bash
 # Clone, install, and setup in one go
-git clone https://github.com/iamtherealtim/upwatch.git && cd upwatch && composer install && npm install && cp env .env && php spark upwatch:install
+git clone https://github.com/daemonlabsapp/upwatch.git && cd upwatch && composer install && npm install && cp env .env && php spark upwatch:install
 ```
 
 Then edit your `.env` file with database credentials and visit `http://localhost:8080`!
@@ -712,8 +712,8 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 
 Found a bug? Have a feature request?
 
-1. Check [existing issues](https://github.com/iamtherealtim/upwatch/issues)
-2. Create a [new issue](https://github.com/iamtherealtim/upwatch/issues/new) with:
+1. Check [existing issues](https://github.com/daemonlabsapp/upwatch/issues)
+2. Create a [new issue](https://github.com/daemonlabsapp/upwatch/issues/new) with:
    - Clear description
    - Steps to reproduce
    - Expected vs actual behavior
@@ -730,13 +730,13 @@ Found a bug? Have a feature request?
 - 🔌 **Webhook Support** - Custom integrations
 - ☁️ **Cloud Hosting Option** - Managed SaaS version
 
-See our [Project Board](https://github.com/iamtherealtim/upwatch/projects) for detailed progress.
+See our [Project Board](https://github.com/daemonlabsapp/upwatch/projects) for detailed progress.
 
 ## 🏆 Support & Community
 
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/iamtherealtim/upwatch/discussions)
-- � **Issues**: [Bug Reports & Feature Requests](https://github.com/iamtherealtim/upwatch/issues)
-- 📖 **Wiki**: [Documentation Wiki](https://github.com/iamtherealtim/upwatch/wiki)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/daemonlabsapp/upwatch/discussions)
+- � **Issues**: [Bug Reports & Feature Requests](https://github.com/daemonlabsapp/upwatch/issues)
+- 📖 **Wiki**: [Documentation Wiki](https://github.com/daemonlabsapp/upwatch/wiki)
 - ⭐ **Star us** on GitHub if you find UpWatch useful!
 
 ## �📄 License
@@ -777,7 +777,7 @@ copies of the Software...
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=iamtherealtim/upwatch&type=Date)](https://star-history.com/#iamtherealtim/upwatch&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=daemonlabsapp/upwatch&type=Date)](https://star-history.com/#daemonlabsapp/upwatch&Date)
 
 ---
 

@@ -14,13 +14,13 @@
     "tailwindcss"
   ],
   "author": "iamtherealtim",
-  "homepage": "https://github.com/iamtherealtim/upwatch",
+  "homepage": "https://github.com/daemonlabsapp/upwatch",
   "repository": {
     "type": "git",
-    "url": "https://github.com/iamtherealtim/upwatch.git"
+    "url": "https://github.com/daemonlabsapp/upwatch.git"
   },
   "bugs": {
-    "url": "https://github.com/iamtherealtim/upwatch/issues"
+    "url": "https://github.com/daemonlabsapp/upwatch/issues"
   },
   "license": "MIT",
   "devDependencies": {

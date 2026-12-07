@@ -27,7 +27,7 @@ This document explains how to deploy UpWatch to production.
 1. **Clone repository on server:**
    ```bash
    cd /var/www
-   git clone https://github.com/iamtherealtim/upwatch.git
+   git clone https://github.com/daemonlabsapp/upwatch.git
    cd upwatch
    ```
 

@@ -3,16 +3,16 @@
     "description": "Open-source uptime monitoring and status pages made simple",
     "license": "MIT",
     "type": "project",
-    "homepage": "https://github.com/iamtherealtim/upwatch",
+    "homepage": "https://github.com/daemonlabsapp/upwatch",
     "support": {
-        "issues": "https://github.com/iamtherealtim/upwatch/issues",
-        "source": "https://github.com/iamtherealtim/upwatch",
-        "docs": "https://github.com/iamtherealtim/upwatch#readme"
+        "issues": "https://github.com/daemonlabsapp/upwatch/issues",
+        "source": "https://github.com/daemonlabsapp/upwatch",
+        "docs": "https://github.com/daemonlabsapp/upwatch#readme"
     },
     "authors": [
         {
             "name": "iamtherealtim",
-            "homepage": "https://github.com/iamtherealtim"
+            "homepage": "https://github.com/daemonlabsapp"
         }
     ],
     "keywords": [
